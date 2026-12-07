@@ -20,6 +20,8 @@ export interface WritingEntry {
   href: string;
   // Set on posts that belong to a multi-chapter series.
   series?: WritingSeries;
+  // Set on the two posts shown under "Selected writing" on the homepage.
+  homepage?: boolean;
 }
 
 // Add one object per published piece. Order doesn't matter.
@@ -57,6 +59,7 @@ export const writing: WritingEntry[] = [
     category: "Interviews & Career",
     platform: "Medium",
     href: "https://medium.com/@shanmugaperumal96/my-system-design-interview-experience-70cf3548507c",
+    homepage: true,
   },
   {
     title: "No Apps. No Hacks. Just One Habit That Brought Me Calm",
@@ -74,6 +77,7 @@ export const writing: WritingEntry[] = [
     platform: "Medium",
     href: "https://medium.com/@shanmugaperumal96/the-day-my-salary-stopped-coming-3d572040f12e",
     series: { name: "When My Salary Stopped", chapter: 1 },
+    homepage: true,
   },
   {
     title: "Chapter 2 — When We Started Counting Cents Instead of Euros",
