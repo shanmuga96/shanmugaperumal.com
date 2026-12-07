@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Image from "next/image";
+import Link from "next/link";
 import type { ReactNode } from "react";
 import profilePhoto from "@/assets/images/profile.webp";
 import SocialIcon from "@/components/ui/SocialIcons";
@@ -72,7 +73,13 @@ export default function AboutPage ()
             <p>
               That path shaped how I work. I like taking initiative, simplifying processes for the wider
               team, and helping juniors find their footing, especially the ones who came in the way I
-              did. Explaining something is still the best way I know to understand it.
+              did. Explaining something is still the best way I know to understand it.{ " " }
+              <Link
+                href="/projects"
+                className={ `rounded-sm text-neutral-900 underline underline-offset-4 transition-colors hover:text-neutral-600 ${ focusRing }` }
+              >
+                See what that looks like in practice <span aria-hidden="true">→</span>
+              </Link>
             </p>
             <p>
               Outside of code, I write. On <TextLink href={ mediumHref }>Medium</TextLink> I share honest

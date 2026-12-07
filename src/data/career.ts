@@ -15,7 +15,7 @@ export const careerHighlights: CareerHighlight[] = [
     company: "Telepresenz",
     location: "South Holland, the Netherlands",
     summary:
-      "Proposed and led the move from a monolith to microservices, since scaled to about 28 services, and rebuilt authentication around JWT with token rotation and MFA.",
+      "Proposed and led the move from a monolith to microservices, since scaled to 32 services, and rebuilt authentication around JWT with token rotation and MFA.",
   },
   {
     period: "2024 – 2025",
