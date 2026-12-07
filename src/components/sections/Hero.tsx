@@ -26,10 +26,10 @@ export default function Hero ()
       </p>
 
       <p className="mt-8 max-w-2xl text-base leading-7 text-neutral-600 sm:text-lg sm:leading-8">
-        Eight years building with React, TypeScript, Node.js and AWS, on PostgreSQL, MongoDB
-        and Redis. I&apos;ve led a monolith-to-microservices migration and built Redis caching,
-        enterprise SSO and access control, WCAG-accessible interfaces and SAP integrations.
-        I&apos;m comfortable owning either end of the stack.
+        Eight years across TypeScript and Java: React, Angular, Node.js and Spring Boot, on
+        PostgreSQL, MongoDB and Redis, deployed on AWS. I&apos;ve led a monolith-to-microservices
+        migration, built Spring Boot APIs in production, and picked up Perl at Booking.com when
+        the work needed it. I&apos;m comfortable owning either end of the stack.
       </p>
 
       <p className="mt-4 max-w-2xl text-base leading-7 text-neutral-600 sm:text-lg sm:leading-8">

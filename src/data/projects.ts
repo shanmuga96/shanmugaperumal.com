@@ -35,10 +35,10 @@ export const projects: Project[] = [
   {
     title: "Trusted with high-stakes work at a global platform",
     summary:
-      "I joined Booking.com on a contract to work on an internal tool. My frontend work earned an extension, and with it the job of building the first version of their content moderation policy page, required under the EU's Digital Services Act in 2023.",
+      "I joined Booking.com on a contract to work on an internal tool, picking up Perl for its backend changes. My frontend work earned an extension, and with it the job of building the first version of their content moderation policy page, required under the EU's Digital Services Act in 2023.",
     forYourTeam:
       "I earn trust quickly and deliver compliance work to the review standards of a large international company.",
-    tech: [ "React", "TypeScript", "EU Digital Services Act" ],
+    tech: [ "React", "TypeScript", "Perl", "EU Digital Services Act" ],
     highlight:
       "On contract at Booking.com, I built the first version of their content moderation policy page, required under the EU's Digital Services Act.",
     link: {
@@ -63,7 +63,7 @@ export const projects: Project[] = [
       "I independently managed a parking and garage management platform used by several Dutch municipalities (gemeentes). On the UI, I raised its accessibility score by more than 35% towards WCAG 2.1, fixed colour contrast across the UI, and built colour themes so each municipality could match its own house style.",
     forYourTeam:
       "I bring WCAG know-how to the team, so public-facing products work for every user and are ready for the European Accessibility Act (in force since June 2025).",
-    tech: [ "WCAG 2.1", "Colour contrast", "Theming", "Angular", "TypeScript" ],
+    tech: [ "WCAG 2.1", "Colour contrast", "Theming", "Angular", "TypeScript", "Java", "Spring Boot" ],
   },
   {
     title: "Building blocks and enterprise integrations",
