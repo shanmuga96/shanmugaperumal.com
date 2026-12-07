@@ -5,7 +5,7 @@ import { projects } from "@/data/projects";
 export const metadata: Metadata = {
   title: "Projects | Shanmugaperumal Seenivasan",
   description:
-    "What Shanmugaperumal Seenivasan can do for your product: modernising live platforms, compliance work for global companies, accessibility and data dashboards.",
+    "Projects by Shanmugaperumal Seenivasan: modernising live platforms, compliance work for a global company, security, accessibility, enterprise integrations and data dashboards.",
 };
 
 const focusRing =
@@ -22,7 +22,7 @@ export default function ProjectsPage ()
         id="projects-heading"
         className="mt-4 text-4xl font-semibold tracking-tight text-neutral-900"
       >
-        What I&apos;ve done, and what it means for you.
+        What I&apos;ve built, and what I bring to a team.
       </h1>
       <p className="mt-4 max-w-2xl text-lg leading-8 text-neutral-600">
         I&apos;ve worked inside a large international company and in small startups. That taught me two
@@ -43,8 +43,8 @@ export default function ProjectsPage ()
               </p>
 
               <p className="mt-6 border-l-2 border-neutral-900 pl-4 text-base leading-7 text-neutral-900">
-                <span className="font-semibold">For you: </span>
-                { project.forYou }
+                <span className="font-semibold">For your team: </span>
+                { project.forYourTeam }
               </p>
 
               <ul aria-label="Skills and tools" className="mt-6 flex flex-wrap gap-2">
