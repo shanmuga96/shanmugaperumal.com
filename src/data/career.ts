@@ -10,7 +10,7 @@ export interface CareerHighlight
 // Newest first.
 export const careerHighlights: CareerHighlight[] = [
   {
-    period: "2025 – Present",
+    period: "2025 – 2026",
     role: "Senior Full Stack Developer",
     company: "Telepresenz",
     location: "South Holland, the Netherlands",
