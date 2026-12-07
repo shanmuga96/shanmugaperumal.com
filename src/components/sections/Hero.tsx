@@ -11,7 +11,7 @@ export default function Hero ()
       className="flex min-h-[60vh] flex-col justify-center py-12 sm:min-h-[70vh] sm:py-16 lg:py-24"
     >
       <p className="text-xs font-medium uppercase tracking-[0.2em] text-neutral-500 sm:text-sm sm:tracking-[0.28em]">
-        Senior full stack developer · Rijswijk, the Netherlands
+        Senior full stack developer · Frontend or backend · Rijswijk, NL
       </p>
 
       <h1
@@ -22,17 +22,20 @@ export default function Hero ()
       </h1>
 
       <p className="mt-3 max-w-3xl text-xl leading-snug tracking-tight text-neutral-500 sm:mt-4 sm:text-3xl lg:text-4xl">
-        I build for the web, and I write.
+        I modernise live products without stopping the business, and I write about the work.
       </p>
 
       <p className="mt-8 max-w-2xl text-base leading-7 text-neutral-600 sm:text-lg sm:leading-8">
-        Eight years in the JavaScript ecosystem, mostly React, TypeScript, Node.js and AWS.
-        Outside of code, I write honest essays about life abroad and technical interviews,
-        and Tamil poems about people, memories and small moments.
+        Eight years building with React, TypeScript, Node.js and AWS, on PostgreSQL, MongoDB
+        and Redis. I&apos;ve led a monolith-to-microservices migration and built Redis caching,
+        enterprise SSO and access control, WCAG-accessible interfaces and SAP integrations.
+        I&apos;m comfortable owning either end of the stack.
       </p>
 
       <p className="mt-4 max-w-2xl text-base leading-7 text-neutral-600 sm:text-lg sm:leading-8">
-        To me they&apos;re the same habit: pay attention, break it down, say it clearly.
+        Outside of code, I write honest essays about life abroad and technical interviews,
+        and Tamil poems about people, memories and small moments. To me they&apos;re the same
+        habit: pay attention, break it down, say it clearly.
       </p>
 
       <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center">
