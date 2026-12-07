@@ -60,9 +60,11 @@ export default function AboutPage ()
 
           <div className="mt-6 max-w-2xl space-y-5 text-lg leading-8 text-neutral-600">
             <p>
-              I&apos;m Shanmugaperumal, a senior full stack developer based in Rijswijk, the Netherlands.
+              I&apos;m Shanmugaperumal, a{ " " }
+              <strong className="font-semibold text-neutral-900">senior full stack developer</strong>{ " " }
+              based in Rijswijk, the Netherlands.
               For more than eight years I&apos;ve worked mostly in the JavaScript ecosystem, with React,
-              TypeScript, Node.js and AWS at the core.
+              TypeScript, Node.js and AWS at the core, and PostgreSQL, MongoDB and Redis behind them.
             </p>
             <p>
               I trained as an electrical engineer, not a computer scientist. I came to software through
