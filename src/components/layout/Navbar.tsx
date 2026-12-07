@@ -24,7 +24,7 @@ const navigation = [
 export default function Navbar ()
 {
   return (
-    <header className="border-b border-neutral-200">
+    <header className="sticky top-0 z-50 border-b border-neutral-200 bg-white/90 backdrop-blur">
       <Container>
         <nav
           aria-label="Main"
