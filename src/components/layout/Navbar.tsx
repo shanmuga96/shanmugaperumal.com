@@ -4,6 +4,10 @@ import NavLink from "@/components/layout/NavLink";
 
 const navigation = [
   {
+    name: "Projects",
+    href: "/projects",
+  },
+  {
     name: "Writing",
     href: "/writing",
   },
