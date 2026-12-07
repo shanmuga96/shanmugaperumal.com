@@ -37,8 +37,14 @@ export default function Hero ()
 
       <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center">
         <Link
-          href="/writing"
+          href="/projects"
           className={ `rounded-full bg-neutral-900 px-5 py-3 text-center text-sm font-medium text-white transition-colors hover:bg-neutral-700 ${ focusRing }` }
+        >
+          View Projects
+        </Link>
+        <Link
+          href="/writing"
+          className={ `rounded-full border border-neutral-300 px-5 py-3 text-center text-sm font-medium text-neutral-900 transition-colors hover:border-neutral-900 ${ focusRing }` }
         >
           Explore Writing
         </Link>
