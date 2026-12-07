@@ -12,6 +12,9 @@ export interface Project
   // What that experience means for a client.
   forYou: string;
   tech: string[];
+  // Set on the few projects shown under "Selected work" on the homepage.
+  // One sentence: the problem and the outcome, readable in a few seconds.
+  highlight?: string;
   link?: ProjectLink;
   // Short caveat shown under the link, e.g. when the live page has changed since.
   note?: string;
@@ -26,6 +29,8 @@ export const projects: Project[] = [
     forYou:
       "I can modernise the product you already have, without stopping your business.",
     tech: [ "React", "TypeScript", "Node.js", "Microservices", "Component library", "JWT auth", "SOLID", "CI/CD" ],
+    highlight:
+      "In my first month at the company, I proposed and led the move from a monolith to 32 microservices, while clients kept using the platform every day.",
   },
   {
     title: "Trusted with high-stakes work at a global platform",
@@ -34,6 +39,8 @@ export const projects: Project[] = [
     forYou:
       "Someone who earns trust fast and delivers compliance work to the review standards of a large international company.",
     tech: [ "React", "TypeScript", "EU Digital Services Act" ],
+    highlight:
+      "On contract at Booking.com, I built the first version of their content moderation policy page, required under the EU's Digital Services Act.",
     link: {
       label: "See the live page on Booking.com",
       href: "https://www.booking.com/content-moderation-policy/overview-page.html",
@@ -47,6 +54,8 @@ export const projects: Project[] = [
     forYou:
       "Stronger security for your platform: sign-in that works with the identity systems your company already uses, and access rules that give every user exactly the rights they need.",
     tech: [ "PingFederate", "Azure AD", "SSO", "MFA", "JWT", "RBAC", "Permission-based access" ],
+    highlight:
+      "I've integrated enterprise SSO with PingFederate and Azure AD, enforced MFA, and built role- and permission-based access control.",
   },
   {
     title: "Accessible software for Dutch municipalities",
